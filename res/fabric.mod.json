@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "quickbuild",
+  "version": "1.3.2",
+  "name": "Quick Build",
+  "description": "Pick two corners and fill the box with the block you're holding, or break everything in it. V to build, ` to break.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["quickbuild.QuickBuild"],
+    "client": ["quickbuild.QuickBuildClient"],
+    "modmenu": ["quickbuild.MenuButton"]
+  },
+  "mixins": ["quickbuild.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~26.4", "fabric-api": "*" }
+}
