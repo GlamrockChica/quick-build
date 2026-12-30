@@ -1,0 +1,8 @@
+{
+  "key.category.quickbuild.main": "Quick Build",
+  "key.quickbuild.build": "Build, then break",
+  "key.quickbuild.break": "Break",
+  "key.quickbuild.solid_hollow": "Solid / hollow",
+  "key.quickbuild.undo": "Undo the last one",
+  "key.quickbuild.settings": "Open settings"
+}
